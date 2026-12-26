@@ -1,0 +1,36 @@
+:root {
+  --bg: #050505;
+  --text: #eeeeee;
+  --accent: #ffc93c;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin: 16px 8px 4px;
+}
+
+p {
+  color: var(--accent);
+  margin: 0 8px 8px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  margin: auto;
+}
+
+html,body{height:100%;overflow:hidden;background:#050505}
+canvas{position:fixed;inset:0;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover}
+@media (min-aspect-ratio:1/1){canvas{object-fit:contain}}
+h1,p{position:relative;z-index:1;text-shadow:0 0 6px #000,0 0 12px #000}
